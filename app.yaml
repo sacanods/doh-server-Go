@@ -1,0 +1,10 @@
+runtime: go121
+
+env_variables:
+  CACHE_TTL: "600"
+  BATCH_SIZE: "3"
+  TIMEOUT: "4"
+
+automatic_scaling:
+  max_instances: 10
+  min_instances: 0
